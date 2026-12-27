@@ -7,14 +7,14 @@ const tech = [
   "LangGraph",
   "LangChain",
   "RAG",
-  "LLM Agents",
+  "AI Agents",
   "PostgreSQL",
   "Redis",
   "AWS",
   "Docker",
   "Node.js",
   "System Design",
-  "Evaluation",
+  "Kubernetes",
 ];
 
 export function TechMarquee() {

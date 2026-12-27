@@ -27,12 +27,13 @@ export const metadata: Metadata = {
   description: site.tagline,
   authors: [{ name: site.name }],
   keywords: [
-    "Full-Stack AI Engineer",
+    site.name,
+    "Full Stack AI Engineer",
     "LLM Engineer",
-    "Freelancer",
-    "Sydney",
+    "Shanghai",
     "React",
     "Next.js",
+    "Node.js",
     "Python",
     "FastAPI",
     "AI Training",
@@ -41,13 +42,13 @@ export const metadata: Metadata = {
     title: `${site.name} | ${site.title}`,
     description: site.tagline,
     type: "website",
-    locale: "en_AU",
+    locale: "en_US",
   },
 };
 
 export default async function RootLayout({ children }: LayoutProps<"/">) {
   const cookieStore = await cookies();
-  const skipIntro = cookieStore.get("mr-intro-v2")?.value === "1";
+  const skipIntro = cookieStore.get("kc-intro-v1")?.value === "1";
 
   return (
     <html

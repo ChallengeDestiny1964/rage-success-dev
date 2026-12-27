@@ -7,7 +7,7 @@ import { categories, projects, projectsIn } from "@/data/projects";
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "Live AI agents, web platforms, mobile apps and bots built by Mohamed Rage, each shown on its real running screen.",
+    "Live AI agents, web platforms, mobile apps and bots, each shown on its real running screen.",
 };
 
 export default function ProjectsPage() {

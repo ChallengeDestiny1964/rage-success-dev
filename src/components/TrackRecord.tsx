@@ -98,8 +98,8 @@ export function TrackRecord() {
         </div>
         <div className="max-w-sm md:text-right">
           <p className="text-[15px] leading-relaxed text-muted">
-            Eight years of production engineering across AI platforms, telecom-scale systems and
-            logistics software.
+            Six years of production engineering across AI data infrastructure, content platforms,
+            API management and website building.
           </p>
           <Link href="/experience" className="link-arrow mt-3">
             Full experience
@@ -108,9 +108,9 @@ export function TrackRecord() {
         </div>
       </div>
 
-      <div className="relative mt-14 hidden lg:block" aria-hidden>
+      <div className="relative mt-14 hidden xl:block" aria-hidden>
         <span className="career-rail-line" />
-        <div className="relative grid grid-cols-3 gap-5">
+        <div className="relative grid grid-cols-4 gap-5">
           {roles.map((role) => (
             <div
               key={role.slug}
@@ -131,7 +131,7 @@ export function TrackRecord() {
         </span>
       </div>
 
-      <div className="mt-8 grid gap-5 lg:mt-6 lg:grid-cols-3">
+      <div className="mt-8 grid gap-5 md:grid-cols-2 xl:mt-6 xl:grid-cols-4">
         {roles.map((role, index) => (
           <CareerCard key={role.slug} role={role} featured={index === roles.length - 1} />
         ))}

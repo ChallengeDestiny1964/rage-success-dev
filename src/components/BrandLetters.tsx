@@ -121,14 +121,14 @@ export function BrandTitle({
   delayMs?: number;
 }) {
   const ready = useBrandReady(tone);
-  const rest = "Full-Stack AI Engineer";
+  const rest = site.title.replace(/^Senior /, "");
   const seniorLen = "Senior".length;
 
   return (
     <p
       className={`brand-title brand-title--${tone}${ready ? " is-ready" : ""} ${className}`.trim()}
       style={{ "--brand-delay": `${delayMs}ms` } as CSSProperties}
-      aria-label="Senior Full-Stack AI Engineer"
+      aria-label={site.title}
     >
       <span className="brand-title-senior" aria-hidden>
         <LetterRow text="Senior" charClass="brand-title-char brand-title-char--serif" />

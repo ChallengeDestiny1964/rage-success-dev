@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { education, experience } from "@/data/experience";
+import { site } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Experience",
-  description:
-    "Professional experience for Mohamed Rage across Relevance AI, Telstra, and WiseTech Global.",
+  description: `Professional experience of ${site.name} at ${experience.map((role) => role.company).join(", ")}.`,
 };
 
 export default function ExperiencePage() {
@@ -12,11 +12,11 @@ export default function ExperiencePage() {
     <section className="shell py-16 md:py-24">
       <p className="eyebrow">Experience</p>
       <h1 className="display mt-5 max-w-3xl text-[clamp(2.8rem,6vw,4.6rem)] leading-[0.92] text-ink">
-        Eight years of <span className="accent-serif">production</span> engineering
+        Six years of <span className="accent-serif">production</span> engineering
       </h1>
       <p className="lede mt-6 max-w-2xl">
-        From AI product systems to large-scale full-stack delivery — with a consistent focus on
-        architecture quality, debugging depth, and shippable outcomes.
+        From website building and API management to large-scale content platforms and AI data
+        infrastructure, with a consistent focus on reliability, maintainability and quality.
       </p>
 
       <div className="mt-14">
@@ -42,8 +42,8 @@ export default function ExperiencePage() {
                 {role.start} – {role.end}
               </p>
             </div>
-            <p className="mt-6 max-w-3xl text-sm leading-relaxed text-muted">{role.summary}</p>
-            <ul className="mt-6 grid max-w-3xl gap-3">
+            <p className="mt-6 max-w-3xl leading-relaxed text-ink-soft">{role.summary}</p>
+            <ul className="mt-7 grid gap-x-10 gap-y-4 lg:grid-cols-2">
               {role.bullets.map((bullet) => (
                 <li key={bullet} className="flex gap-3 text-sm leading-relaxed text-muted">
                   <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />

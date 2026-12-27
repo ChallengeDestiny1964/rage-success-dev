@@ -11,10 +11,10 @@ import { focusAreas } from "@/data/skills";
 import { site } from "@/data/site";
 
 const credentials = [
-  { label: "Experience", value: "8+ years", icon: BriefcaseIcon },
-  { label: "Focus", value: "Full-Stack AI", icon: BrainCircuitIcon },
-  { label: "Base", value: "Sydney · Remote", icon: MapPinIcon },
-  { label: "Industries", value: "AI · Telecom · Logistics", icon: Building2Icon },
+  { label: "Experience", value: "6+ years", icon: BriefcaseIcon },
+  { label: "Focus", value: "Full Stack AI", icon: BrainCircuitIcon },
+  { label: "Base", value: "Shanghai · Remote", icon: MapPinIcon },
+  { label: "Industries", value: "Data · Media · APIs", icon: Building2Icon },
 ];
 
 export default function HomePage() {

@@ -4,10 +4,10 @@ import { useId } from "react";
 import { site } from "@/data/site";
 
 const nodes = [
-  [11, 27.5],
-  [11, 12.5],
-  [29, 12.5],
-  [29, 27.5],
+  [12.5, 28],
+  [12.5, 12],
+  [27.5, 12],
+  [27.5, 28],
 ] as const;
 
 export function LogoMark({ className = "h-10 w-10" }: { className?: string }) {
@@ -39,7 +39,7 @@ export function LogoMark({ className = "h-10 w-10" }: { className?: string }) {
       <rect x="0.5" y="0.5" width="39" height="39" rx="10.5" fill="none" stroke="#ffffff" strokeOpacity="0.1" />
 
       <path
-        d="M11 27.5V12.5L20 21.5L29 12.5V27.5"
+        d="M12.5 12V28M12.5 20H18.5M27.5 12L18.5 20L27.5 28"
         fill="none"
         stroke="#e8f0f6"
         strokeWidth="2.2"
@@ -49,8 +49,8 @@ export function LogoMark({ className = "h-10 w-10" }: { className?: string }) {
       {nodes.map(([cx, cy]) => (
         <circle key={`${cx}-${cy}`} cx={cx} cy={cy} r="2.3" fill="#e8f0f6" />
       ))}
-      <circle className="logo-mark-glow" cx="20" cy="21.5" r="7" fill={`url(#${glow})`} />
-      <circle cx="20" cy="21.5" r="2.9" fill="#5fd4d8" stroke="#0d1a25" strokeWidth="1.2" />
+      <circle className="logo-mark-glow" cx="18.5" cy="20" r="7" fill={`url(#${glow})`} />
+      <circle cx="18.5" cy="20" r="2.9" fill="#5fd4d8" stroke="#0d1a25" strokeWidth="1.2" />
     </svg>
   );
 }
@@ -64,7 +64,7 @@ export function Logo() {
           {site.name}
         </span>
         <span className="mt-1.5 block text-[11.5px] font-medium leading-none tracking-[-0.005em] text-muted">
-          Full-Stack AI Engineer
+          Full Stack AI Engineer
         </span>
       </span>
     </span>

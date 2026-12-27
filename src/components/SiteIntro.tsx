@@ -5,14 +5,14 @@ import { BrandName, BrandTitle } from "@/components/BrandLetters";
 import { LogoMark } from "@/components/Logo";
 import { site } from "@/data/site";
 
-const STORAGE_KEY = "mr-intro-v2";
-const COOKIE_KEY = "mr-intro-v2";
+const STORAGE_KEY = "kc-intro-v1";
+const COOKIE_KEY = "kc-intro-v1";
 const DURATION_MS = 5000;
 const EXIT_MS = 700;
 
 const bootLines = [
   "Booting senior engineering profile…",
-  "Loading 8+ years of production delivery…",
+  "Loading 6+ years of production delivery…",
   "Mounting AI agents, RAG & evaluation…",
   "Warming full-stack product systems…",
   "Aligning for client-ready engagement…",
@@ -20,8 +20,8 @@ const bootLines = [
 ] as const;
 
 const credentials = [
-  { label: "Experience", value: "8+ years" },
-  { label: "Specialty", value: "Full-Stack AI" },
+  { label: "Experience", value: "6+ years" },
+  { label: "Specialty", value: "Full Stack AI" },
   { label: "Availability", value: "Open now" },
 ] as const;
 
@@ -168,7 +168,7 @@ export function SiteIntro({ skip = false }: { skip?: boolean }) {
               delayMs={520}
             />
             <p className="site-intro-lede">
-              8+ years shipping full-stack products, LLM systems, and evaluation-ready engineering
+              6+ years shipping full-stack products, LLM systems, and evaluation-ready engineering
               for clients who need production outcomes — not demos.
             </p>
 

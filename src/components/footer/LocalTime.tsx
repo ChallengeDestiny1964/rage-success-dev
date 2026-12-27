@@ -2,8 +2,8 @@
 
 import { useSyncExternalStore } from "react";
 
-const formatter = new Intl.DateTimeFormat("en-AU", {
-  timeZone: "Australia/Sydney",
+const formatter = new Intl.DateTimeFormat("en-US", {
+  timeZone: "Asia/Shanghai",
   hour: "numeric",
   minute: "2-digit",
   timeZoneName: "short",
@@ -14,7 +14,7 @@ function subscribe(onChange: () => void) {
   return () => clearInterval(timer);
 }
 
-export function SydneyTime() {
+export function LocalTime() {
   const time = useSyncExternalStore(
     subscribe,
     () => formatter.format(Date.now()),

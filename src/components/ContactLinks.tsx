@@ -1,4 +1,4 @@
-import { ArrowUpRightIcon, MailIcon, PhoneIcon } from "lucide-react";
+import { ArrowUpRightIcon, MailIcon } from "lucide-react";
 import type { CSSProperties, ReactNode } from "react";
 import { siGithub } from "simple-icons";
 import { site } from "@/data/site";
@@ -33,16 +33,6 @@ const contacts: {
     cta: "Start the conversation",
     tone: "#0e7c80",
     icon: <MailIcon className="h-[18px] w-[18px]" strokeWidth={1.9} aria-hidden />,
-  },
-  {
-    id: "phone",
-    label: "Phone",
-    value: site.contact.phone,
-    href: site.contact.phoneHref,
-    invite: "Prefer a real conversation? I’m in Sydney time.",
-    cta: "Call now",
-    tone: "#2a7fd4",
-    icon: <PhoneIcon className="h-[18px] w-[18px]" strokeWidth={1.9} aria-hidden />,
   },
   {
     id: "github",

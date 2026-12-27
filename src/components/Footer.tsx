@@ -1,10 +1,10 @@
-import { ArrowUpIcon, ArrowUpRightIcon, MailIcon, PhoneIcon } from "lucide-react";
+import { ArrowUpIcon, ArrowUpRightIcon, MailIcon } from "lucide-react";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { siGithub } from "simple-icons";
 import { CopyEmail } from "@/components/footer/CopyEmail";
 import { HideOnPaths } from "@/components/footer/HideOnPaths";
-import { SydneyTime } from "@/components/footer/SydneyTime";
+import { LocalTime } from "@/components/footer/LocalTime";
 import { LogoMark } from "@/components/Logo";
 import { site } from "@/data/site";
 
@@ -26,11 +26,6 @@ const socials: { label: string; href: string; icon: ReactNode }[] = [
     label: "Email",
     href: `mailto:${site.contact.email}`,
     icon: <MailIcon className="h-4 w-4" strokeWidth={1.8} aria-hidden />,
-  },
-  {
-    label: "Phone",
-    href: site.contact.phoneHref,
-    icon: <PhoneIcon className="h-4 w-4" strokeWidth={1.8} aria-hidden />,
   },
 ];
 
@@ -127,9 +122,9 @@ export function Footer() {
           </p>
           <div className="flex items-center gap-6">
             <p className="flex items-center gap-2">
-              Sydney
+              Shanghai
               <span className="text-ink-soft">
-                <SydneyTime />
+                <LocalTime />
               </span>
             </p>
             <a href="#top" className="footer-top">

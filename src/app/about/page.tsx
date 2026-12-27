@@ -1,15 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import type { CSSProperties } from "react";
 import { BrandName, BrandTitle } from "@/components/BrandLetters";
-import { TechStack } from "@/components/TechChip";
 import { education } from "@/data/experience";
 import { focusAreas, skillGroups } from "@/data/skills";
 import { site } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "About",
-  description: `About ${site.name}, Senior Full-Stack AI Engineer based in Sydney, Australia.`,
+  description: `About ${site.name}, ${site.title} based in ${site.location}.`,
 };
 
 export default function AboutPage() {
@@ -18,7 +16,7 @@ export default function AboutPage() {
       <p className="eyebrow">About</p>
       <BrandName className="mt-5 max-w-3xl text-[clamp(2.8rem,6vw,4.6rem)]" />
       <BrandTitle className="mt-3 text-[clamp(1.4rem,2.6vw,1.9rem)]" delayMs={280} />
-      <div className="lede mt-8 max-w-2xl space-y-4">
+      <div className="lede mt-8 max-w-3xl space-y-4">
         {site.summary.map((paragraph) => (
           <p key={paragraph}>{paragraph}</p>
         ))}
@@ -40,30 +38,31 @@ export default function AboutPage() {
       </div>
 
       <div className="mt-20">
-        <p className="eyebrow">Skills</p>
-        <h2 className="display mt-4 text-4xl text-ink md:text-5xl">
-          Stack depth clients can <span className="accent-serif">verify</span>
-        </h2>
-        <div className="skill-groups mt-10">
-          {skillGroups.map((group, index) => (
-            <article
-              key={group.title}
-              className="skill-group"
-              data-skill={group.id}
-              style={{ "--i": index } as CSSProperties}
-            >
-              <div className="skill-group-shell">
-                <div className="skill-group-head">
-                  <span className="skill-group-index" aria-hidden>
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <h3 className="skill-group-title">{group.title}</h3>
-                </div>
-                <TechStack items={group.items} layout="grid" className="mt-5" />
-              </div>
-            </article>
-          ))}
+        <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+          <div>
+            <p className="eyebrow">Skills</p>
+            <h2 className="display mt-4 text-4xl text-ink md:text-5xl">
+              What I <span className="accent-serif">work</span> with
+            </h2>
+          </div>
+          <Link href="/skills" className="link-arrow shrink-0">
+            View all skills
+            <span aria-hidden>→</span>
+          </Link>
         </div>
+        <ul className="mt-8 flex flex-wrap gap-2">
+          {skillGroups.map((group) => (
+            <li key={group.id}>
+              <Link
+                href={`/skills#${group.id}`}
+                className="inline-flex items-center gap-2 rounded-full bg-white/70 px-3.5 py-1.5 text-[0.82rem] font-medium text-ink-soft shadow-[inset_0_0_0_1px_rgba(8,16,24,0.08)] transition hover:bg-white hover:text-ink"
+              >
+                {group.title}
+                <span className="mono text-[0.68rem] text-muted">{group.items.length}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
       </div>
 
       <div className="surface mt-16 rounded-[1.75rem] p-7 md:p-10">

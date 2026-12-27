@@ -1,6 +1,6 @@
-# Mohamed Rage Portfolio
+# Kai Chen Portfolio
 
-Senior Full-Stack AI Engineer portfolio built with Next.js, React, TypeScript, and Tailwind CSS.
+Senior Full Stack AI Engineer portfolio built with Next.js, React, TypeScript, and Tailwind CSS.
 
 ## Run locally
 
@@ -16,13 +16,17 @@ Open [http://localhost:3000](http://localhost:3000).
 - `npm run dev` — development server
 - `npm run build` — production build
 - `npm run start` — serve production build
-- `npm run resume:pdf` — regenerate `public/Mohamed-Rage-Resume.pdf`
+
+## Updating the resume
+
+Replace `public/Kai-Chen-Resume.pdf`, then edit `src/data/site.ts`, `src/data/experience.ts` and `src/data/skills.ts` to match.
 
 ## Pages
 
 - `/` Home
-- `/projects` Case studies
+- `/projects` Projects
 - `/experience` Work history
-- `/about` Bio + skills
-- `/resume` Updated resume + PDF download
-- `/contact` GitHub, email, phone, LinkedIn only
+- `/skills` Skills by area
+- `/about` Bio + education
+- `/resume` Resume + PDF download
+- `/contact` Email, GitHub, LinkedIn

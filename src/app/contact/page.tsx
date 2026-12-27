@@ -4,7 +4,7 @@ import { site } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: `Contact ${site.name} via email, phone, GitHub, or LinkedIn.`,
+  description: `Contact ${site.name} via email, GitHub, or LinkedIn.`,
 };
 
 const briefSteps = [
@@ -31,13 +31,12 @@ export default function ContactPage() {
           Ready when your next build needs a <span className="accent-serif">senior</span> hand
         </h1>
         <p className="lede mt-6 max-w-2xl">
-          Freelancer.com clients, AI training platforms, and remote product teams hire me to ship
-          production systems — not demos. Pick a channel below and I’ll respond with a clear next
-          step.
+          I’m open to full-stack product work, LLM integration, and AI training and evaluation
+          projects. Pick a channel below and I’ll respond with a clear next step.
         </p>
         <p className="contact-hero-note mt-5">
           <span className="contact-hero-pulse" aria-hidden />
-          Sydney · Remote · Usually replies within one business day
+          Shanghai · Remote · Usually replies within one business day
         </p>
       </div>
 
